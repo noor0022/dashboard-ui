@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NovaDash - A premium modern admin dashboard with real-time analytics and elegant dark mode UI.">
+    <title>NovaDash — Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#7c3aed"/>
+                                <stop offset="100%" stop-color="#06b6d4"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="28" height="28" rx="8" fill="url(#logoGrad)"/>
+                        <path d="M8 14L12 10L16 14L20 8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="20" cy="8" r="2" fill="white"/>
+                    </svg>
+                </div>
+                <span class="logo-text">NovaDash</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Main</span>
+                <a href="#" class="nav-item active" id="nav-dashboard">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-analytics">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    <span>Analytics</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-customers">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    <span>Customers</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-orders">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span>Orders</span>
+                    <span class="nav-badge">24</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-section-title">Management</span>
+                <a href="#" class="nav-item" id="nav-products">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    <span>Products</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-messages">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <span>Messages</span>
+                    <span class="nav-badge pulse">3</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-settings">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="user-card" id="user-card">
+                <div class="user-avatar">
+                    <div class="avatar-initials">AK</div>
+                    <span class="status-dot online"></span>
+                </div>
+                <div class="user-info">
+                    <span class="user-name">Alex Kumar</span>
+                    <span class="user-role">Administrator</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar" id="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle sidebar">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="18" y2="18"/></svg>
+                </button>
+                <div class="search-container" id="search-container">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" class="search-input" id="search-input" placeholder="Search anything..." aria-label="Search">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <button class="topbar-btn" id="btn-theme" aria-label="Toggle theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="topbar-btn has-notification" id="btn-notifications" aria-label="Notifications">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                </button>
+                <div class="topbar-divider"></div>
+                <button class="topbar-btn avatar-btn" id="btn-profile" aria-label="Profile">
+                    <div class="avatar-small">AK</div>
+                </button>
+            </div>
+        </header>
+
+        <!-- Page Content -->
+        <div class="page-content">
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <h1 class="page-title" id="page-title">Dashboard</h1>
+                    <p class="page-subtitle">Welcome back, Alex. Here's what's happening today.</p>
+                </div>
+                <div class="page-actions">
+                    <button class="btn btn-secondary" id="btn-export">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        Export
+                    </button>
+                    <button class="btn btn-primary" id="btn-add-widget">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        Add Widget
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid" id="stats-grid">
+                <div class="stat-card" id="stat-revenue" style="--card-accent: #7c3aed;">
+                    <div class="stat-header">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #7c3aed, #a78bfa);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <span class="stat-trend up">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                            +12.5%
+                        </span>
+                    </div>
+                    <div class="stat-value">$48,592</div>
+                    <div class="stat-label">Total Revenue</div>
+                    <div class="stat-sparkline" id="sparkline-revenue"></div>
+                </div>
+
+                <div class="stat-card" id="stat-users" style="--card-accent: #06b6d4;">
+                    <div class="stat-header">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #06b6d4, #67e8f9);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <span class="stat-trend up">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                            +8.2%
+                        </span>
+                    </div>
+                    <div class="stat-value">12,847</div>
+                    <div class="stat-label">Active Users</div>
+                    <div class="stat-sparkline" id="sparkline-users"></div>
+                </div>
+
+                <div class="stat-card" id="stat-orders" style="--card-accent: #f59e0b;">
+                    <div class="stat-header">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #f59e0b, #fcd34d);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        </div>
+                        <span class="stat-trend down">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+                            -3.1%
+                        </span>
+                    </div>
+                    <div class="stat-value">1,284</div>
+                    <div class="stat-label">Total Orders</div>
+                    <div class="stat-sparkline" id="sparkline-orders"></div>
+                </div>
+
+                <div class="stat-card" id="stat-conversion" style="--card-accent: #10b981;">
+                    <div class="stat-header">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #10b981, #6ee7b7);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <span class="stat-trend up">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                            +5.7%
+                        </span>
+                    </div>
+                    <div class="stat-value">3.24%</div>
+                    <div class="stat-label">Conversion Rate</div>
+                    <div class="stat-sparkline" id="sparkline-conversion"></div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="charts-grid">
+                <!-- Main Chart -->
+                <div class="card chart-card" id="revenue-chart-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Revenue Overview</h2>
+                            <p class="card-subtitle">Monthly revenue performance</p>
+                        </div>
+                        <div class="chart-tabs" id="chart-tabs">
+                            <button class="chart-tab active" data-period="weekly">Weekly</button>
+                            <button class="chart-tab" data-period="monthly">Monthly</button>
+                            <button class="chart-tab" data-period="yearly">Yearly</button>
+                        </div>
+                    </div>
+                    <div class="chart-container" id="main-chart">
+                        <canvas id="revenueCanvas"></canvas>
+                    </div>
+                </div>
+
+                <!-- Donut Chart -->
+                <div class="card donut-card" id="traffic-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Traffic Sources</h2>
+                            <p class="card-subtitle">Where your visitors come from</p>
+                        </div>
+                    </div>
+                    <div class="donut-container">
+                        <canvas id="donutCanvas" width="220" height="220"></canvas>
+                        <div class="donut-center">
+                            <span class="donut-total" id="donut-total">24.8K</span>
+                            <span class="donut-label">Visitors</span>
+                        </div>
+                    </div>
+                    <div class="donut-legend" id="donut-legend">
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background: #7c3aed;"></span>
+                            <span class="legend-text">Direct</span>
+                            <span class="legend-value">42%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background: #06b6d4;"></span>
+                            <span class="legend-text">Organic</span>
+                            <span class="legend-value">28%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background: #f59e0b;"></span>
+                            <span class="legend-text">Referral</span>
+                            <span class="legend-value">18%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background: #10b981;"></span>
+                            <span class="legend-text">Social</span>
+                            <span class="legend-value">12%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="bottom-grid">
+                <!-- Recent Orders Table -->
+                <div class="card table-card" id="orders-table-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Recent Orders</h2>
+                            <p class="card-subtitle">Latest transactions across all channels</p>
+                        </div>
+                        <button class="btn btn-ghost" id="btn-view-all">View All</button>
+                    </div>
+                    <div class="table-wrapper">
+                        <table class="data-table" id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Product</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="order-id">#ORD-7291</td>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="customer-avatar" style="background: linear-gradient(135deg, #7c3aed, #a78bfa);">SP</div>
+                                            <div>
+                                                <span class="customer-name">Sarah Parker</span>
+                                                <span class="customer-email">sarah@email.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Pro Dashboard License</td>
+                                    <td class="amount">$299.00</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-id">#ORD-7290</td>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="customer-avatar" style="background: linear-gradient(135deg, #06b6d4, #67e8f9);">JM</div>
+                                            <div>
+                                                <span class="customer-name">James Mitchell</span>
+                                                <span class="customer-email">james@email.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Enterprise Suite</td>
+                                    <td class="amount">$1,499.00</td>
+                                    <td><span class="status-badge processing">Processing</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-id">#ORD-7289</td>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="customer-avatar" style="background: linear-gradient(135deg, #f59e0b, #fcd34d);">ER</div>
+                                            <div>
+                                                <span class="customer-name">Emily Roberts</span>
+                                                <span class="customer-email">emily@email.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Starter Plan</td>
+                                    <td class="amount">$49.00</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-id">#ORD-7288</td>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="customer-avatar" style="background: linear-gradient(135deg, #10b981, #6ee7b7);">DK</div>
+                                            <div>
+                                                <span class="customer-name">David Kim</span>
+                                                <span class="customer-email">david@email.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Team License</td>
+                                    <td class="amount">$799.00</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-id">#ORD-7287</td>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="customer-avatar" style="background: linear-gradient(135deg, #ec4899, #f9a8d4);">LW</div>
+                                            <div>
+                                                <span class="customer-name">Lisa Wang</span>
+                                                <span class="customer-email">lisa@email.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Pro Dashboard License</td>
+                                    <td class="amount">$299.00</td>
+                                    <td><span class="status-badge cancelled">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Activity Feed -->
+                <div class="card activity-card" id="activity-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Activity Feed</h2>
+                            <p class="card-subtitle">Recent system events</p>
+                        </div>
+                    </div>
+                    <div class="activity-feed" id="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #10b981;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>New sale</strong> — Pro Dashboard License purchased</p>
+                                <span class="activity-time">2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #7c3aed;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>New user</strong> — Michael Chen registered</p>
+                                <span class="activity-time">15 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #06b6d4;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Server update</strong> — v2.4.1 deployed successfully</p>
+                                <span class="activity-time">1 hour ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #f59e0b;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Warning</strong> — API rate limit at 80%</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #10b981;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Payment received</strong> — $1,499.00 from Enterprise</p>
+                                <span class="activity-time">3 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #ec4899;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Support ticket</strong> — #1482 marked resolved</p>
+                                <span class="activity-time">4 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot" style="background: #7c3aed;"></div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>New feature</strong> — Dark mode enabled globally</p>
+                                <span class="activity-time">5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
